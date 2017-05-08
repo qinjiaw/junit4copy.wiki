@@ -1,1 +1,1 @@
-1. [新手入门](www.baidu.com)
+1. [新手入门](https://github.com/qinjiaw/junit4copy/wiki/junit4copy)
