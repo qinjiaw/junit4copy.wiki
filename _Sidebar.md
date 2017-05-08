@@ -1,1 +1,1 @@
-![ss](D:\wallpapers\pexels-photo-55787.jpeg)
+1. [新手入门](www.baidu.com)
